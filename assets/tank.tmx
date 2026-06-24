@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.10.2" orientation="orthogonal" renderorder="right-down" width="16" height="16" tilewidth="64" tileheight="64" infinite="0" nextlayerid="8" nextobjectid="100">
+ <tileset firstgid="1" name="tileset" tilewidth="64" tileheight="64" tilecount="54" columns="9">
+  <image source="tileset.png" width="576" height="384"/>
+ </tileset>
+ <tileset firstgid="55" name="tileset_gutter" tilewidth="64" tileheight="64" tilecount="63" columns="9">
+  <image source="tileset_gutter.png" width="594" height="504"/>
+ </tileset>
+ <tileset firstgid="118" name="PC Computer - PlataGO Super Platform Game Maker - Environment Tiles" tilewidth="64" tileheight="64" tilecount="4096" columns="64">
+  <image source="blocks.png" width="4096" height="4096"/>
+ </tileset>
+ <tileset firstgid="4214" name="tileset" tilewidth="64" tileheight="64" tilecount="54" columns="9">
+  <image source="tileset.png" trans="ff00ff" width="576" height="384"/>
+ </tileset>
+ <layer id="1" name="background" width="16" height="16">
+  <data encoding="csv">
+4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,
+13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,11,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,11,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,11,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+13,11,14,14,14,14,14,14,14,14,14,14,14,14,14,15,
+22,23,23,23,23,23,23,23,23,23,23,23,23,23,23,24
+</data>
+ </layer>
+ <layer id="2" name="graphics" width="16" height="16">
+  <data encoding="csv">
+0,5,0,0,0,0,0,0,0,0,0,0,0,5,0,0,
+0,893,893,893,893,893,0,893,893,893,893,893,0,893,0,0,
+0,893,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,893,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,893,0,0,893,0,0,0,0,893,0,0,893,893,893,15,
+0,893,0,0,893,0,893,0,0,0,0,0,0,0,0,0,
+13,893,0,0,0,0,893,0,0,0,0,0,893,893,893,15,
+0,0,0,893,893,893,893,0,893,893,0,0,0,0,0,0,
+0,0,0,893,0,0,0,0,0,893,0,0,0,0,0,0,
+0,0,0,893,0,0,0,0,0,893,0,0,0,0,0,0,
+0,893,893,893,0,0,0,0,0,893,0,0,0,0,0,0,
+0,0,0,893,0,893,893,893,0,0,0,0,0,0,0,0,
+0,893,0,893,0,893,0,0,0,0,0,0,0,0,0,0,
+0,893,0,893,0,893,893,893,0,0,0,893,0,0,893,0,
+0,893,0,893,0,0,0,0,0,0,0,893,0,0,893,0,
+0,23,0,23,0,0,0,0,0,0,0,23,0,0,23,24
+</data>
+ </layer>
+ <objectgroup id="3" name="block">
+  <object id="54" x="64" y="64" width="64" height="384"/>
+  <object id="55" x="128" y="64" width="256" height="64"/>
+  <object id="56" x="448" y="64" width="320" height="64"/>
+  <object id="58" x="832" y="64" width="64" height="64"/>
+  <object id="59" x="768" y="256" width="192" height="64"/>
+  <object id="60" x="576" y="256" width="64" height="64"/>
+  <object id="61" x="384" y="320" width="64" height="192"/>
+  <object id="62" x="192" y="448" width="192" height="64"/>
+  <object id="67" x="192" y="512" width="64" height="448"/>
+  <object id="69" x="64" y="768" width="64" height="192"/>
+  <object id="70" x="64" y="640" width="128" height="64"/>
+  <object id="71" x="320" y="704" width="192" height="64"/>
+  <object id="72" x="320" y="832" width="192" height="64"/>
+  <object id="73" x="320" y="768" width="64" height="64"/>
+  <object id="74" x="576" y="448" width="64" height="256"/>
+  <object id="75" x="512" y="448" width="64" height="64"/>
+  <object id="76" x="704" y="832" width="64" height="128"/>
+  <object id="77" x="896" y="832" width="64" height="128"/>
+  <object id="78" x="768" y="384" width="192" height="64"/>
+  <object id="79" x="256" y="256" width="64" height="128"/>
+  <object id="88" x="1024" y="0.666667" width="0.125" height="1023.21"/>
+  <object id="91" x="0" y="0" width="1024" height="0.333333"/>
+  <object id="93" x="0" y="0" height="1024"/>
+  <object id="95" x="0" y="1024" width="1024"/>
+ </objectgroup>
+</map>

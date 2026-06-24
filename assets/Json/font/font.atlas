@@ -1,0 +1,20 @@
+
+font.png
+size: 2048, 2048
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+db
+  rotate: false
+  xy: 1, 839
+  size: 1920, 1080
+  orig: 1920, 1080
+  offset: 0, 0
+  index: -1
+OpenSans-Italic
+  rotate: false
+  xy: 1, 770
+  size: 506, 67
+  orig: 506, 67
+  offset: 0, 0
+  index: -1

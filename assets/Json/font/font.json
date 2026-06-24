@@ -1,0 +1,34 @@
+{
+  "com.badlogic.gdx.graphics.Color": {
+    "RGBA_0_0_0_255": {
+      "r": 0,
+      "g": 0,
+      "b": 1,
+      "a": 1
+    },
+    "RGBA_255_255_255_255": {
+      "r": 1,
+      "g": 1,
+      "b": 1,
+      "a": 1
+    }
+  },
+  "com.badlogic.gdx.graphics.g2d.BitmapFont": {
+    "OpenSans-Italic": {
+      "file": "OpenSans-Italic.fnt",
+      "scaledSize": 10,
+      "markupEnabled": false,
+      "flip": false
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.Label$LabelStyle": {
+    "default": {
+      "font": "OpenSans-Italic"
+    }
+  },
+  "com.badlogic.gdx.scenes.scene2d.ui.TextTooltip$TextTooltipStyle": {
+    "default": {
+      "label": "default"
+    }
+  }
+}
